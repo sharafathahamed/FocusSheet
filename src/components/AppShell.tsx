@@ -6,6 +6,7 @@ import { signOut, useSession } from "next-auth/react";
 
 const NAV = [
   { href: "/app/dashboard", label: "Dashboard" },
+  { href: "/app/timer", label: "Timer" },
   { href: "/app/history", label: "History" },
   { href: "/app/leaderboard", label: "Leaderboard" },
   { href: "/app/analytics", label: "Analytics" },
